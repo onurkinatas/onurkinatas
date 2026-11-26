@@ -17,13 +17,28 @@
 
 ## Tech stack
 
-| | |
-|---|---|
-| **Languages** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/csharp/csharp-original.svg" height="40" alt="C#" title="C#" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" title="JavaScript" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/html5/html5-original.svg" height="40" alt="HTML" title="HTML" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/css3/css3-original.svg" height="40" alt="CSS" title="CSS" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/sass/sass-original.svg" height="40" alt="Sass" title="Sass" /> |
-| **Backend** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/dotnetcore/dotnetcore-original.svg" height="40" alt=".NET / ASP.NET Core" title=".NET / ASP.NET Core" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/entityframeworkcore/entityframeworkcore-original.svg" height="40" alt="Entity Framework Core" title="Entity Framework Core" /> |
-| **Databases & messaging** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="40" alt="SQL Server" title="SQL Server" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/postgresql/postgresql-original.svg" height="40" alt="PostgreSQL" title="PostgreSQL" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/redis/redis-original.svg" height="40" alt="Redis" title="Redis" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/rabbitmq/rabbitmq-original.svg" height="40" alt="RabbitMQ" title="RabbitMQ" /> |
-| **Frontend & mobile** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/jquery/jquery-original.svg" height="40" alt="jQuery" title="jQuery" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/react/react-original.svg" height="40" alt="React Native" title="React Native" /> <img src="https://cdn.simpleicons.org/expo/000020/ffffff" height="40" alt="Expo" title="Expo" /> |
-| **Tools** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/docker/docker-original.svg" height="40" alt="Docker" title="Docker" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/git/git-original.svg" height="40" alt="Git" title="Git" /> |
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="12.5%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/csharp/csharp-original.svg" height="56" alt="C#" /><br /><sub><b>C#</b></sub></td>
+    <td align="center" width="12.5%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/dotnetcore/dotnetcore-original.svg" height="56" alt=".NET" /><br /><sub><b>.NET</b></sub></td>
+    <td align="center" width="12.5%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/entityframeworkcore/entityframeworkcore-original.svg" height="56" alt="EF Core" /><br /><sub><b>EF Core</b></sub></td>
+    <td align="center" width="12.5%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="56" alt="SQL Server" /><br /><sub><b>SQL Server</b></sub></td>
+    <td align="center" width="12.5%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/postgresql/postgresql-original.svg" height="56" alt="PostgreSQL" /><br /><sub><b>PostgreSQL</b></sub></td>
+    <td align="center" width="12.5%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/redis/redis-original.svg" height="56" alt="Redis" /><br /><sub><b>Redis</b></sub></td>
+    <td align="center" width="12.5%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/rabbitmq/rabbitmq-original.svg" height="56" alt="RabbitMQ" /><br /><sub><b>RabbitMQ</b></sub></td>
+    <td align="center" width="12.5%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/docker/docker-original.svg" height="56" alt="Docker" /><br /><sub><b>Docker</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="12.5%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/javascript/javascript-original.svg" height="56" alt="JavaScript" /><br /><sub><b>JavaScript</b></sub></td>
+    <td align="center" width="12.5%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/html5/html5-original.svg" height="56" alt="HTML" /><br /><sub><b>HTML</b></sub></td>
+    <td align="center" width="12.5%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/css3/css3-original.svg" height="56" alt="CSS" /><br /><sub><b>CSS</b></sub></td>
+    <td align="center" width="12.5%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/sass/sass-original.svg" height="56" alt="Sass" /><br /><sub><b>Sass</b></sub></td>
+    <td align="center" width="12.5%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/jquery/jquery-original.svg" height="56" alt="jQuery" /><br /><sub><b>jQuery</b></sub></td>
+    <td align="center" width="12.5%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/react/react-original.svg" height="56" alt="React Native" /><br /><sub><b>React Native</b></sub></td>
+    <td align="center" width="12.5%"><img src="https://cdn.simpleicons.org/expo/000020/ffffff" height="56" alt="Expo" /><br /><sub><b>Expo</b></sub></td>
+    <td align="center" width="12.5%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/git/git-original.svg" height="56" alt="Git" /><br /><sub><b>Git</b></sub></td>
+  </tr>
+</table>
 
 ## GitHub stats
 
